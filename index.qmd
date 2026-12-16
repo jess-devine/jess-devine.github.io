@@ -1,0 +1,58 @@
+---
+title: "Jess K. Devine"
+subtitle: 'MSc candidate<br>Department of Biological Sciences<br>University of Cape Town<br><br>Email: dvnjes001 [at] myuct.ac.za'
+page-layout: full
+image: photo.jpeg
+about:
+  template: trestles
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/jess-devine
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jess-devine/
+    - text: '<i class="ai ai-orcid"></i> ORCID'
+      href: https://orcid.org/0009-0003-0381-0738
+---
+
+```{=html}
+<style>
+@media (min-width: 768px) {
+  .quarto-about-trestles .about-entity {
+    position: sticky;
+    top: 2rem;
+    align-self: start;
+  }
+}
+.quarto-about-trestles .subtitle {
+  font-size: 1rem;
+}
+</style>
+```
+
+## About
+
+I am an MSc candidate at the University of Cape Town (UCT), developing a forensic provenance tool to combat cycad poaching, using a machine-learning strontium isoscape of South Africa. I am supervised by Prof. Adam West (UCT), Dr. Clément Bataille (Purdue University) and Michèle Pfab (SANBI), and am a member of the West Lab and the Centre for Statistics in Ecology, Environment and Conservation (SEEC). My Honours research project integrated global change ecology, plant physiology, and causal inference. I am passionate about conservation and ecological research, and committed to leveraging my statistical expertise in these fields.
+
+## Education
+
+- BSc Honours with distinction (Biological Sciences), University of Cape Town (2025) 
+- BSc with distinction (triple major: Applied Statistics, Biology, and Quantitative Biology), University of Cape Town (2022 to 2024)
+
+## Awards
+
+- Oppenheimer Memorial Trust Scholarship (2027)
+- Dorothy Cameron Scholarship (2026)
+- Dean's Merit List (2024)
+- Dean's Merit List (2023)
+
+## Presentations
+
+- **Devine, J.K.**, West, A.G., Bataille, C. & Pfab, M. (2026). *Cycad Strontium Isoscape (CSI): A Forensic Tool to Combat Poaching of Endangered South African Plants*. Conference presentation, ISOECOL 2026, Hong Kong, 13 October.
+
+## Experience
+
+- Field and Laboratory Demonstrator, Biological Sciences, University of Cape Town (2025 to present)
+- Tutor, Statistical Sciences, University of Cape Town (2025 to 2026)
+- Research Assistant, Bolus Herbarium, University of Cape Town (2023 to 2024)
