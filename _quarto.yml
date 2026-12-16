@@ -12,3 +12,9 @@ format:
     theme: cosmo
     include-in-header:
       text: '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">'
+      
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - "google*.html"
