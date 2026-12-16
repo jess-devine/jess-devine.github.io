@@ -4,6 +4,8 @@ project:
 
 website:
   title: "Jess K. Devine"
+  site-url: https://jess-devine.github.io
+  description: "Jess K. Devine, MSc candidate at the University of Cape Town working on isotope ecology and cycad conservation."
 
 format:
   html:
