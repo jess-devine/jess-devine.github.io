@@ -1,1 +1,10 @@
-Sitemap: https://jess-devine.github.io/sitemap.xml
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+Disallow: /
+
+User-agent: *
+Allow: /
