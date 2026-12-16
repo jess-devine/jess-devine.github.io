@@ -8,6 +8,8 @@ website:
   title: "Jess K. Devine"
   site-url: https://jess-devine.github.io
   description: "Jess K. Devine, MSc candidate at the University of Cape Town working on isotope ecology and cycad conservation."
+  page-footer:
+  center: "© 2026 Jess K. Devine. Text licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Photos all rights reserved."
 
 format:
   html:
